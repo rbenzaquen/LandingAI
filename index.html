@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BoulderTech AI — Agents that Execute</title>
+  <meta name="description" content="BoulderTech helps enterprises run AI workflows connected to secure crypto rails." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0B0F14;--panel:#111823;--muted:#9AA7B8;--text:#EAF1F8;--line:#223044;--brand:#5EEAD4;--brand2:#7DD3FC}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui;background:radial-gradient(80% 120% at 80% -20%, #123 0%, var(--bg) 55%);color:var(--text)}
+    .wrap{max-width:1120px;margin:0 auto;padding:28px 20px} .nav{display:flex;justify-content:space-between;align-items:center}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700} .logo img{width:28px;height:28px;border-radius:6px}
+    .btn{padding:12px 16px;border-radius:12px;border:1px solid var(--line);color:var(--text);text-decoration:none;display:inline-block}
+    .btn.primary{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#061018;border:none;font-weight:700}
+    .hero{padding:72px 0 30px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px} h1{font-size:52px;line-height:1.05;margin:0 0 14px}
+    p{color:var(--muted);font-size:18px;line-height:1.6} .actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .card{background:rgba(17,24,35,.75);border:1px solid var(--line);border-radius:18px;padding:20px}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 40px}.kpi b{font-size:28px;display:block}
+    .section{padding:34px 0} h2{font-size:34px;margin:0 0 8px} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .uc h3{margin:4px 0 8px;font-size:18px}.arch{display:grid;gap:10px}.layer{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#0f1621}
+    .footer{padding:40px 0 65px;text-align:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr} h1{font-size:40px}.grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="logo"><img src="https://www.bouldertech.fi/_next/static/media/Logonegro.19dda516.png" alt="BoulderTech logo"/><span>BoulderTech.fi</span></div>
+      <a class="btn" href="#demo">Book a demo</a>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <h1>Deploy AI agents that can actually execute.</h1>
+        <p>BoulderTech helps enterprises run AI workflows connected to secure crypto rails — with policy controls, human approvals, and production-grade reliability.</p>
+        <div class="actions">
+          <a class="btn primary" href="#demo">Book a Demo</a>
+          <a class="btn" href="#platform">See Agent Workflows</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Platform Layers</h3>
+        <div class="arch">
+          <div class="layer"><b>Management</b><br><small>Monitoring, evals, optimization</small></div>
+          <div class="layer"><b>Business Context</b><br><small>Playbooks, SOPs, internal knowledge</small></div>
+          <div class="layer"><b>Orchestration</b><br><small>Multi-agent routing + HITL approvals</small></div>
+          <div class="layer"><b>Execution</b><br><small>Wallet policies, simulation, secure tx</small></div>
+          <div class="layer"><b>Infrastructure</b><br><small>Multi-model, secure integrations</small></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kpis">
+      <div class="card kpi"><b>3x</b>Operational throughput</div>
+      <div class="card kpi"><b>40%</b>Faster resolution time</div>
+      <div class="card kpi"><b>< 2 weeks</b>To first pilot</div>
+    </div>
+
+    <section class="section">
+      <h2>Reimagine how work gets done</h2>
+      <p>Operationalize AI across your most critical workflows with secure execution and measurable outcomes.</p>
+      <div class="grid" style="margin-top:16px">
+        <div class="card uc"><h3>Treasury Operations</h3><p>Automate rebalancing, payments, and treasury actions with explicit approval gates.</p></div>
+        <div class="card uc"><h3>Support + Action Execution</h3><p>Resolve customer cases and trigger secure actions from a unified agent workflow.</p></div>
+        <div class="card uc"><h3>Growth & Community</h3><p>Run campaign operations, segmentation, and AI-assisted execution at scale.</p></div>
+        <div class="card uc"><h3>Compliance & Risk</h3><p>Policy-by-default automation with full auditability and role-based controls.</p></div>
+        <div class="card uc"><h3>Finance Ops</h3><p>Reduce manual operations with deterministic orchestration and governed execution.</p></div>
+        <div class="card uc"><h3>Internal AI Copilots</h3><p>Deploy role-specific agents grounded in your systems, data, and playbooks.</p></div>
+      </div>
+    </section>
+
+    <section id="platform" class="section">
+      <h2>A production platform for AI + Crypto operations</h2>
+      <div class="card">
+        <p><b>Why BoulderTech:</b> built for teams that need execution, not demos. Secure transaction controls, human-in-the-loop governance, and rapid deployment focused on business KPIs.</p>
+      </div>
+    </section>
+
+    <section id="demo" class="footer">
+      <h2>Ready to operationalize AI with secure execution?</h2>
+      <p>Book a 30-minute architecture session with BoulderTech.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn primary" href="mailto:hello@bouldertech.fi">Book a Demo</a>
+        <a class="btn" href="https://www.bouldertech.fi/contact">Talk to Sales</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
